@@ -1,0 +1,6 @@
+# melos_managed_dependency_overrides: data_store,domain
+dependency_overrides:
+  data_store:
+    path: ..\\data_store
+  domain:
+    path: ..\\domain
